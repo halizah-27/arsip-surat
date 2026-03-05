@@ -57,3 +57,9 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Daftar Nama Kelompok
+
+1. Adelia Amanda Pratiwi
+2. Halizah Nur Aulia
+3. Rhaisya Aulia Zulianti
